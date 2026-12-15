@@ -1,0 +1,613 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Krish Kapoor — Creative Content &amp; Event Professional</title>
+  <meta name="description" content="Digital portfolio of Krish Kapoor — Creative content &amp; event professional specializing in live entertainment, brand activations, F&amp;B operations, and on-ground event execution." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Space+Grotesk:wght@400;500;600;700&family=Syne:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Scroll Progress Bar -->
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- Spotlight Cursor Glow -->
+  <div class="cursor-glow" id="cursorGlow" aria-hidden="true"></div>
+
+  <!-- Ambient Stage Beams -->
+  <div class="stage-bg" aria-hidden="true">
+    <div class="beam beam-1"></div>
+    <div class="beam beam-2"></div>
+    <div class="beam beam-3"></div>
+    <div class="grid-overlay"></div>
+  </div>
+
+  <!-- Navigation -->
+  <header class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a href="#hero" class="brand-mark">
+        <span class="brand-dot"></span>
+        <span>KRISH<span class="accent">.K</span></span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="#about" class="nav-link">About</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#experiences" class="nav-link">Experiences</a>
+        <a href="#brands" class="nav-link">Brands</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="#contact" class="btn btn-sm btn-lime magnetic">Let&rsquo;s Collaborate</a>
+        <button class="hamburger" id="menuToggle" aria-label="Toggle Menu" aria-expanded="false">
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Drawer -->
+    <div class="mobile-drawer" id="mobileDrawer">
+      <a href="#about" class="mobile-link">About</a>
+      <a href="#skills" class="mobile-link">Skills &amp; Tools</a>
+      <a href="#experiences" class="mobile-link">Past Experiences</a>
+      <a href="#brands" class="mobile-link">Brand Network</a>
+      <a href="#contact" class="mobile-link mobile-cta">Let&rsquo;s Collaborate</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO SECTION -->
+    <section class="hero section" id="hero">
+      <canvas id="heroCanvas" class="hero-canvas" aria-hidden="true"></canvas>
+
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="eyebrow-pill reveal">
+            <span class="pulse-dot"></span>
+            <span>CREATIVE CONTENT &amp; EVENT PROFESSIONAL</span>
+          </div>
+
+          <h1 class="hero-title reveal">
+            <span class="title-line">KRISH</span>
+            <span class="title-line title-outline">KAPOOR</span>
+          </h1>
+
+          <div class="hero-role reveal">
+            <span class="role-prefix">Specializing in</span>
+            <span class="typing-wrap">
+              <span id="typingRole" class="typing-text">Live Entertainment &amp; Tours</span>
+              <span class="typing-caret" aria-hidden="true">|</span>
+            </span>
+          </div>
+
+          <p class="hero-bio reveal">
+            Creative content and event professional with experience in social media management,
+            content creation, event promotions, and brand communication. Skilled in designing
+            promotional creatives, reels, posters, and digital campaigns with strong visual storytelling
+            and audience engagement.
+          </p>
+
+          <div class="hero-cta-row reveal">
+            <a href="#experiences" class="btn btn-lime magnetic">
+              <span>Explore Live Shows</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+            </a>
+            <a href="#contact" class="btn btn-glass magnetic">
+              <span>Book Consultation</span>
+            </a>
+            <a href="https://www.instagram.com/__krishhxx/" target="_blank" rel="noopener noreferrer" class="btn btn-icon" aria-label="Krish Kapoor Instagram">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg>
+            </a>
+          </div>
+
+          <div class="hero-quick-tags reveal">
+            <span>Travis Scott India</span>
+            <span>Diljit Dosanjh Aura Tour</span>
+            <span>Karan Aujla P-Pop Culture</span>
+            <span>One8 Premier</span>
+          </div>
+        </div>
+
+        <!-- 3D Tilt Portrait Card -->
+        <div class="hero-visual reveal">
+          <div class="portrait-stage" id="portraitCard">
+            <div class="portrait-ring"></div>
+            <div class="portrait-frame">
+              <img
+                src="assets/images/krish-portrait.jpg"
+                alt="Krish Kapoor standing beside a Red Bull event truck"
+                class="portrait-img"
+              />
+              <div class="portrait-sheen"></div>
+              <div class="portrait-overlay-bar">
+                <div>
+                  <span class="tag-mono">ON-GROUND &amp; CREATIVE LEAD</span>
+                  <h3>Krish Kapoor</h3>
+                </div>
+                <span class="badge-live">BACKSTAGE TO MAIN STAGE</span>
+              </div>
+            </div>
+
+            <!-- Floating Interactive Chips -->
+            <div class="float-chip chip-top" data-depth="24">
+              <span class="chip-num">50+</span>
+              <span class="chip-lbl">Events Executed</span>
+            </div>
+            <div class="float-chip chip-bottom" data-depth="32">
+              <span class="chip-num">30+</span>
+              <span class="chip-lbl">Brand Partners</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Kinetic Ticker Strip -->
+      <div class="hero-marquee" aria-hidden="true">
+        <div class="marquee-track">
+          <span>EXPRESSION &bull; RHYTHM &bull; CULTURE</span>
+          <span>LIVE ENTERTAINMENT</span>
+          <span>BRAND ACTIVATIONS</span>
+          <span>F&amp;B OPERATIONS</span>
+          <span>ON-GROUND EXECUTION</span>
+          <span>EXPRESSION &bull; RHYTHM &bull; CULTURE</span>
+          <span>LIVE ENTERTAINMENT</span>
+          <span>BRAND ACTIVATIONS</span>
+          <span>F&amp;B OPERATIONS</span>
+          <span>ON-GROUND EXECUTION</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- IMPACT COUNTERS -->
+    <section class="stats-band">
+      <div class="container">
+        <div class="stats-grid">
+          <div class="stat-card reveal">
+            <div class="stat-value"><span class="counter" data-target="30">0</span><span class="stat-plus">+</span></div>
+            <div class="stat-label">Brand Partners</div>
+            <p class="stat-sub">F&amp;B, Tech, Beverage &amp; Consumer Leaders</p>
+          </div>
+          <div class="stat-card reveal">
+            <div class="stat-value"><span class="counter" data-target="50">0</span><span class="stat-plus">+</span></div>
+            <div class="stat-label">Successful Events</div>
+            <p class="stat-sub">Concerts, Tours, Sports &amp; Campus Fests</p>
+          </div>
+          <div class="stat-card reveal">
+            <div class="stat-value"><span class="counter" data-target="10">0</span><span class="stat-plus">+</span></div>
+            <div class="stat-label">Cities Covered</div>
+            <p class="stat-sub">Pan-India On-Ground Operations</p>
+          </div>
+          <div class="stat-card reveal">
+            <div class="stat-value"><span class="counter" data-target="100">0</span><span class="stat-plus">%</span></div>
+            <div class="stat-label">End-to-End Execution</div>
+            <p class="stat-sub">Long-Term Brand Relationships</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT ME & GALLERY -->
+    <section class="section about-section" id="about">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">01 / ABOUT ME</span>
+          <h2 class="section-title">Campus Leadership to <span class="text-lime">Main Stage</span></h2>
+        </div>
+
+        <div class="about-layout">
+          <div class="about-story reveal">
+            <div class="leadership-badge">
+              <span class="pulse-dot"></span>
+              <div>
+                <span class="tag-mono">CAMPUS LEADERSHIP</span>
+                <h3>College President &mdash; University School of Automation and Robotics (USAR), GGSIPU EDC</h3>
+              </div>
+            </div>
+
+            <p class="about-lead">
+              I&rsquo;m <strong>Krish Kapoor</strong> &mdash; a creative content and event professional serving as
+              <strong>College President of the University School of Automation and Robotics (USAR) at GGSIPU EDC</strong>
+              (Guru Gobind Singh Indraprastha University, East Delhi Campus).
+            </p>
+            <p class="about-text">
+              Alongside leading student initiatives, speaker sessions, and large-scale campus culture at GGSIPU EDC, I execute
+              live entertainment operations, Food &amp; Beverage partnerships, brand activations, and digital campaigns across
+              concerts, international tours, and premier sporting championships.
+            </p>
+
+            <div class="about-highlights">
+              <div class="about-pill">
+                <span class="pill-kicker">Role</span>
+                <strong>College President, USAR (GGSIPU EDC)</strong>
+              </div>
+              <div class="about-pill">
+                <span class="pill-kicker">Focus</span>
+                <strong>Event Ops, F&amp;B Partnerships &amp; Brand Activations</strong>
+              </div>
+              <div class="about-pill">
+                <span class="pill-kicker">Creative</span>
+                <strong>Reels, Visual Storytelling &amp; Social Media</strong>
+              </div>
+            </div>
+          </div>
+
+          <div class="about-gallery reveal" id="aboutGallery">
+            <button type="button" class="about-photo-card featured" data-about-idx="0" aria-label="View Main Stage Production photo">
+              <img src="assets/images/about-stage.webp" alt="Krish Kapoor standing on the main concert stage under spotlights and confetti" loading="lazy" style="object-position: center 78%;" />
+              <div class="about-photo-meta">
+                <span class="tag-mono">LIVE STAGE</span>
+                <h4>Main Stage Production</h4>
+              </div>
+            </button>
+
+            <button type="button" class="about-photo-card" data-about-idx="1" aria-label="View GGSIPU EDC Navantra Speaker Session photo">
+              <img src="assets/images/about-event.jpg" alt="Krish Kapoor moderating Navantra Speaker Session at GGSIPU East Delhi Campus" loading="lazy" style="object-position: center 68%;" />
+              <div class="about-photo-meta">
+                <span class="tag-mono">GGSIPU EDC</span>
+                <h4>Navantra Speaker Session</h4>
+              </div>
+            </button>
+
+            <button type="button" class="about-photo-card" data-about-idx="2" aria-label="View BWF World Championships 2026 photo">
+              <img src="assets/images/about-bwf.jpg" alt="Krish Kapoor on the red carpet at BWF World Championships New Delhi 2026" loading="lazy" style="object-position: center 22%;" />
+              <div class="about-photo-meta">
+                <span class="tag-mono">NEW DELHI 2026</span>
+                <h4>BWF World Championships</h4>
+              </div>
+            </button>
+
+            <button type="button" class="about-photo-card" data-about-idx="3" aria-label="View Red Bull F1 showcase photo">
+              <img src="assets/images/about-redbull-f1.jpg" alt="Krish Kapoor beside Oracle Red Bull Racing F1 display truck" loading="lazy" style="object-position: center 58%;" />
+              <div class="about-photo-meta">
+                <span class="tag-mono">BRAND ACTIVATION</span>
+                <h4>Oracle Red Bull Racing</h4>
+              </div>
+            </button>
+
+            <button type="button" class="about-photo-card" data-about-idx="4" aria-label="View Festival Backstage photo">
+              <img src="assets/images/about-backstage.jpg" alt="Krish Kapoor backstage at a live festival" loading="lazy" style="object-position: center 22%;" />
+              <div class="about-photo-meta">
+                <span class="tag-mono">ON-GROUND</span>
+                <h4>Festival Backstage Ops</h4>
+              </div>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS & APPLICATIONS -->
+    <section class="section" id="skills">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">02 / CAPABILITIES &amp; TOOLKIT</span>
+          <h2 class="section-title">Skills &amp; <span class="text-lime">Applications</span></h2>
+          <p class="section-desc">
+            Bridging visual storytelling, digital campaigns, and high-stakes live event execution.
+          </p>
+        </div>
+
+        <div class="skills-workspace reveal">
+          <div class="skills-tabs" role="tablist" aria-label="Skill Categories">
+            <button class="skill-tab active" data-skill-tab="tools" role="tab" aria-selected="true">
+              <span class="tab-idx">01</span> Creative Tools
+            </button>
+            <button class="skill-tab" data-skill-tab="core" role="tab" aria-selected="false">
+              <span class="tab-idx">02</span> Core Skills
+            </button>
+            <button class="skill-tab" data-skill-tab="marketing" role="tab" aria-selected="false">
+              <span class="tab-idx">03</span> Marketing &amp; Brand
+            </button>
+            <button class="skill-tab" data-skill-tab="collab" role="tab" aria-selected="false">
+              <span class="tab-idx">04</span> Brand Collaborations
+            </button>
+          </div>
+
+          <div class="skills-stage">
+            <div class="skill-panel active" id="panel-tools">
+              <div class="panel-header">
+                <h3>Design, Motion &amp; AI Creative Stack</h3>
+                <p>Crafting promotional creatives, high-retention reels, event posters, and 3D/visual concepts.</p>
+              </div>
+              <div class="skill-cards-grid">
+                <div class="mini-card">
+                  <span class="mini-tag">Design</span>
+                  <h4>Canva</h4>
+                  <p>Rapid campaign decks, posters, social kits &amp; sponsor pitch visuals.</p>
+                </div>
+                <div class="mini-card">
+                  <span class="mini-tag">UI / Brand</span>
+                  <h4>Figma</h4>
+                  <p>Layout systems, digital assets, brand identity boards &amp; campaign flows.</p>
+                </div>
+                <div class="mini-card">
+                  <span class="mini-tag">3D Visuals</span>
+                  <h4>Blender</h4>
+                  <p>Stage concepts, 3D mockups &amp; spatial brand activation previews.</p>
+                </div>
+                <div class="mini-card">
+                  <span class="mini-tag">Short-Form</span>
+                  <h4>VN &amp; CapCut</h4>
+                  <p>Fast-turnaround event aftermovies, concert reels &amp; beat-synced edits.</p>
+                </div>
+                <div class="mini-card">
+                  <span class="mini-tag">Next-Gen</span>
+                  <h4>AI Creative Tools</h4>
+                  <p>Accelerated ideation, visual prototyping &amp; campaign automation.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="skill-panel" id="panel-core">
+              <div class="panel-header">
+                <h3>Execution &amp; Communication</h3>
+                <p>Hands-on creative direction paired with real-time social and brand integration.</p>
+              </div>
+              <div class="skill-cards-grid">
+                <div class="mini-card">
+                  <span class="mini-tag">Leadership</span>
+                  <h4>Communication</h4>
+                  <p>Clear stakeholder alignment across artists, sponsors, vendors &amp; crew.</p>
+                </div>
+                <div class="mini-card">
+                  <span class="mini-tag">Digital</span>
+                  <h4>Social Media Handling</h4>
+                  <p>Full-cycle calendar management, live show coverage &amp; community growth.</p>
+                </div>
+                <div class="mini-card">
+                  <span class="mini-tag">Sponsorship</span>
+                  <h4>Brand Integration</h4>
+                  <p>Seamless sponsor touchpoints inside concerts, fests &amp; digital stories.</p>
+                </div>
+                <div class="mini-card">
+                  <span class="mini-tag">Production</span>
+                  <h4>Video Editing</h4>
+                  <p>High-energy event recaps, artist teasers &amp; promotional cutdowns.</p>
+                </div>
+                <div class="mini-card">
+                  <span class="mini-tag">Narrative</span>
+                  <h4>Content Writing</h4>
+                  <p>Punchy campaign hooks, pitch decks, captions &amp; event scripts.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="skill-panel" id="panel-marketing">
+              <div class="panel-header">
+                <h3>Marketing &amp; Audience Growth</h3>
+                <p>Turning cultural moments into measurable reach, ticket velocity, and brand recall.</p>
+              </div>
+              <div class="skill-cards-grid">
+                <div class="mini-card">
+                  <span class="mini-tag">Strategy</span>
+                  <h4>Content Strategy</h4>
+                  <p>Multi-phase hype rollouts from announcement to post-event momentum.</p>
+                </div>
+                <div class="mini-card">
+                  <span class="mini-tag">Identity</span>
+                  <h4>Branding &amp; Identity</h4>
+                  <p>Cohesive visual &amp; tonal worlds for events, tours, and agency properties.</p>
+                </div>
+                <div class="mini-card">
+                  <span class="mini-tag">Culture</span>
+                  <h4>Trend Awareness</h4>
+                  <p>Real-time audio, meme &amp; creator formats tuned for youth and live audiences.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="skill-panel" id="panel-collab">
+              <div class="panel-header">
+                <h3>Brand Collaboration Expertise</h3>
+                <p>Worked with leading brands to create memorable audience experiences through sponsorships &amp; activations.</p>
+              </div>
+              <div class="skill-cards-grid">
+                <div class="mini-card">
+                  <span class="mini-tag">Partnerships</span>
+                  <h4>Event Sponsorships</h4>
+                  <p>End-to-end sponsor acquisition, deliverables &amp; ROI reporting.</p>
+                </div>
+                <div class="mini-card">
+                  <span class="mini-tag">Launches</span>
+                  <h4>Product Launches</h4>
+                  <p>High-impact launch moments anchored in live culture &amp; sampling.</p>
+                </div>
+                <div class="mini-card">
+                  <span class="mini-tag">Hospitality</span>
+                  <h4>Food &amp; Beverage Partnerships</h4>
+                  <p>Exclusive F&amp;B rights, QSR stall integration &amp; bar collaborations.</p>
+                </div>
+                <div class="mini-card">
+                  <span class="mini-tag">Experiential</span>
+                  <h4>Brand Activations</h4>
+                  <p>Interactive on-ground zones that convert footfall into brand love.</p>
+                </div>
+                <div class="mini-card">
+                  <span class="mini-tag">Youth</span>
+                  <h4>Campus &amp; Influencer Campaigns</h4>
+                  <p>College fest ecosystems &amp; creator-led amplification across 10+ cities.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PAST EXPERIENCES & BRAND ACTIVATIONS -->
+    <section class="section" id="experiences">
+      <div class="container">
+        <div class="section-header row-header reveal">
+          <div>
+            <span class="section-kicker">03 / EVENT EXPERIENCE &amp; BRAND ACTIVATIONS</span>
+            <h2 class="section-title">Event <span class="text-cyan">Experiences</span></h2>
+            <p class="section-desc">
+              From international tours, F&amp;B operations, and brand activations to sporting championships — click any showcase to inspect full details.
+            </p>
+          </div>
+
+          <div class="filter-bar" role="group" aria-label="Filter Experiences">
+            <button class="filter-btn active" data-filter="all">All Shows (10)</button>
+            <button class="filter-btn" data-filter="global">Tours &amp; Global</button>
+            <button class="filter-btn" data-filter="punjabi-bolly">Bollywood &amp; Punjabi</button>
+            <button class="filter-btn" data-filter="sports-auto">Sports &amp; Lifestyle</button>
+            <button class="filter-btn" data-filter="hiphop">Hip-Hop</button>
+          </div>
+        </div>
+
+        <div class="experience-grid" id="experienceGrid">
+          <!-- Populated cleanly via JS from authentic Canva data, with static fallback structure -->
+        </div>
+      </div>
+    </section>
+
+    <!-- BRAND PARTNERSHIPS -->
+    <section class="section brands-section" id="brands">
+      <div class="container">
+        <div class="section-header row-header reveal">
+          <div>
+            <span class="section-kicker">04 / PARTNER ECOSYSTEM</span>
+            <h2 class="section-title">Brands We&rsquo;ve <span class="text-lime">Worked With</span></h2>
+            <p class="section-desc">
+              30+ leading F&amp;B, beverage, tech, and consumer brands integrated across live stages, campus properties, and campaigns.
+            </p>
+          </div>
+          <div class="filter-bar" role="group" aria-label="Filter Brands">
+            <button class="brand-filter active" data-brand-cat="all">All Partners (33)</button>
+            <button class="brand-filter" data-brand-cat="fb">F&amp;B &amp; QSR (19)</button>
+            <button class="brand-filter" data-brand-cat="consumer">Beverage, Tech &amp; Consumer (14)</button>
+          </div>
+        </div>
+
+        <!-- Dual Marquee -->
+        <div class="brand-marquees reveal" aria-label="Brand Partners Ticker">
+          <div class="brand-marquee-row">
+            <div class="brand-track track-left" id="marqueeRow1"></div>
+          </div>
+          <div class="brand-marquee-row">
+            <div class="brand-track track-right" id="marqueeRow2"></div>
+          </div>
+        </div>
+
+        <!-- Interactive Brand Grid -->
+        <div class="brand-pill-cloud reveal" id="brandGrid"></div>
+      </div>
+    </section>
+
+    <!-- CONTACT & COLLABORATION HUB -->
+    <section class="section contact-section" id="contact">
+      <div class="container">
+        <div class="contact-card reveal">
+          <div class="contact-left">
+            <span class="section-kicker">05 / THANK YOU!</span>
+            <h2 class="section-title">Let&rsquo;s Connect. <br /><span class="text-lime">Let&rsquo;s Collaborate.</span></h2>
+            <p class="contact-sub">
+              Reach out directly for artist tours, brand activations, F&amp;B partnerships, digital campaigns, or on-ground event execution.
+            </p>
+
+            <div class="contact-methods">
+              <div class="contact-item">
+                <div>
+                  <span class="contact-lbl">Personal Email</span>
+                  <a href="mailto:kapoorkrish0711@gmail.com" class="contact-val">kapoorkrish0711@gmail.com</a>
+                </div>
+                <button class="copy-btn" data-copy="kapoorkrish0711@gmail.com">Copy</button>
+              </div>
+
+              <div class="contact-item">
+                <div>
+                  <span class="contact-lbl">Phone / WhatsApp</span>
+                  <a href="tel:+917860773162" class="contact-val">+91 7860773162</a>
+                </div>
+                <button class="copy-btn" data-copy="+91 7860773162">Copy</button>
+              </div>
+
+              <div class="contact-item">
+                <div>
+                  <span class="contact-lbl">Instagram</span>
+                  <a href="https://www.instagram.com/__krishhxx/" target="_blank" rel="noopener noreferrer" class="contact-val">@__krishhxx</a>
+                </div>
+                <a href="https://www.instagram.com/__krishhxx/" target="_blank" rel="noopener noreferrer" class="copy-btn">Open</a>
+              </div>
+            </div>
+          </div>
+
+          <form class="contact-form" id="inquiryForm">
+            <div class="form-head">
+              <span class="tag-mono">QUICK BRIEF BUILDER</span>
+              <h3>Send a Project Inquiry</h3>
+            </div>
+
+            <div class="field-group">
+              <label for="inquiryType">Collaboration Type</label>
+              <div class="type-pills" id="inquiryPills">
+                <button type="button" class="type-pill active" data-val="Live Event / Concert">Live Event</button>
+                <button type="button" class="type-pill" data-val="Brand Activation / Sponsorship">Brand Activation</button>
+                <button type="button" class="type-pill" data-val="Social Media & Content Campaign">Content &amp; Social</button>
+                <button type="button" class="type-pill" data-val="College / Corporate Event">College / Corporate</button>
+              </div>
+              <input type="hidden" id="inquiryType" value="Live Event / Concert" />
+            </div>
+
+            <div class="field-group">
+              <label for="senderName">Your Name / Brand</label>
+              <input type="text" id="senderName" placeholder="e.g., Arjun Mehta — Red Bull India" required />
+            </div>
+
+            <div class="field-group">
+              <label for="senderMessage">Event or Campaign Brief</label>
+              <textarea id="senderMessage" rows="4" placeholder="City, expected dates, scale, or deliverables..." required></textarea>
+            </div>
+
+            <div class="form-actions">
+              <button type="submit" class="btn btn-lime magnetic">Launch Email Draft</button>
+              <button type="button" class="btn btn-glass" id="copyBriefBtn">Copy Brief</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="yearNow"></span> Krish Kapoor. Crafted for interactive viewing.</p>
+      <a href="#hero" class="back-top">Back to Top &uarr;</a>
+    </div>
+  </footer>
+
+  <!-- Case Study Lightbox Modal -->
+  <div class="modal-backdrop" id="showModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-dialog">
+      <button class="modal-close" id="modalClose" aria-label="Close modal">&times;</button>
+      <div class="modal-body">
+        <div class="modal-media">
+          <img id="modalImg" src="" alt="" />
+        </div>
+        <div class="modal-info">
+          <span class="tag-mono" id="modalCat"></span>
+          <h3 id="modalTitle"></h3>
+          <p class="modal-subtitle" id="modalSubtitle"></p>
+          <p class="modal-desc" id="modalDesc"></p>
+          <div class="modal-highlights" id="modalHighlights"></div>
+          <div class="modal-nav">
+            <button class="btn btn-sm btn-glass" id="modalPrev">&larr; Previous</button>
+            <span class="modal-counter" id="modalCounter"></span>
+            <button class="btn btn-sm btn-lime" id="modalNext">Next &rarr;</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
