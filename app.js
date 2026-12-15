@@ -127,40 +127,40 @@
   // -------------------------------------------------------
   const BRANDS = [
     // F&B & QSR (Page 5)
-    { name: 'Amul', cat: 'fb', label: 'F&B' },
-    { name: 'Mother Dairy', cat: 'fb', label: 'F&B' },
-    { name: 'Starbucks', cat: 'fb', label: 'Cafe' },
-    { name: "Caleb's Coffee", cat: 'fb', label: 'Cafe' },
-    { name: 'Wow! China', cat: 'fb', label: 'QSR' },
-    { name: 'Wow! Momo', cat: 'fb', label: 'QSR' },
-    { name: 'Taco Bell', cat: 'fb', label: 'QSR' },
-    { name: 'Subway', cat: 'fb', label: 'QSR' },
-    { name: 'California Burrito', cat: 'fb', label: 'QSR' },
-    { name: 'Popeyes', cat: 'fb', label: 'QSR' },
-    { name: 'Pizza Hut', cat: 'fb', label: 'QSR' },
-    { name: 'Burger King', cat: 'fb', label: 'QSR' },
-    { name: "Domino's", cat: 'fb', label: 'QSR' },
-    { name: "McDonald's", cat: 'fb', label: 'QSR' },
-    { name: "Nirula's", cat: 'fb', label: 'F&B' },
-    { name: 'Maggi', cat: 'fb', label: 'FMCG' },
-    { name: "Hong's Kitchen", cat: 'fb', label: 'QSR' },
-    { name: 'KFC', cat: 'fb', label: 'QSR' },
-    { name: "Dunkin'", cat: 'fb', label: 'Cafe' },
+    { name: 'Amul', cat: 'fb', label: 'F&B', logo: 'assets/brands/amul.png', tone: 'dark' },
+    { name: 'Mother Dairy', cat: 'fb', label: 'F&B', logo: 'assets/brands/mother-dairy.png', tone: 'light' },
+    { name: 'Starbucks', cat: 'fb', label: 'Cafe', logo: 'assets/brands/starbucks.png', tone: 'dark' },
+    { name: "Caleb's Coffee", cat: 'fb', label: 'Cafe', logo: 'assets/brands/calebs-coffee.png', tone: 'dark' },
+    { name: 'Wow! China', cat: 'fb', label: 'QSR', logo: 'assets/brands/wow-china.png', tone: 'dark' },
+    { name: 'Wow! Momo', cat: 'fb', label: 'QSR', logo: 'assets/brands/wow-momo.png', tone: 'dark' },
+    { name: 'Taco Bell', cat: 'fb', label: 'QSR', logo: 'assets/brands/taco-bell.png', tone: 'dark' },
+    { name: 'Subway', cat: 'fb', label: 'QSR', logo: 'assets/brands/subway.png', tone: 'dark' },
+    { name: 'California Burrito', cat: 'fb', label: 'QSR', logo: 'assets/brands/california-burrito.png', tone: 'dark' },
+    { name: 'Popeyes', cat: 'fb', label: 'QSR', logo: 'assets/brands/popeyes.png', tone: 'dark' },
+    { name: 'Pizza Hut', cat: 'fb', label: 'QSR', logo: 'assets/brands/pizza-hut.png', tone: 'light' },
+    { name: 'Burger King', cat: 'fb', label: 'QSR', logo: 'assets/brands/burger-king.png', tone: 'dark' },
+    { name: "Domino's", cat: 'fb', label: 'QSR', logo: 'assets/brands/dominos.png', tone: 'dark' },
+    { name: "McDonald's", cat: 'fb', label: 'QSR', logo: 'assets/brands/mcdonalds.png', tone: 'light' },
+    { name: "Nirula's", cat: 'fb', label: 'F&B', logo: 'assets/brands/nirulas.png', tone: 'dark' },
+    { name: 'Maggi', cat: 'fb', label: 'FMCG', logo: 'assets/brands/maggi.png', tone: 'dark' },
+    { name: "Hong's Kitchen", cat: 'fb', label: 'QSR', logo: 'assets/brands/hongs-kitchen.png', tone: 'dark' },
+    { name: 'KFC', cat: 'fb', label: 'QSR', logo: 'assets/brands/kfc.png', tone: 'light' },
+    { name: "Dunkin'", cat: 'fb', label: 'Cafe', logo: 'assets/brands/dunkin.png', tone: 'dark' },
     // Beverage, Tech & Consumer (Page 6)
-    { name: 'Coca-Cola', cat: 'consumer', label: 'Beverage' },
-    { name: 'Campa', cat: 'consumer', label: 'Beverage' },
-    { name: 'Red Bull', cat: 'consumer', label: 'Energy' },
-    { name: 'Monster Energy', cat: 'consumer', label: 'Energy' },
-    { name: 'Pepsi', cat: 'consumer', label: 'Beverage' },
-    { name: 'Dell', cat: 'consumer', label: 'Tech' },
-    { name: 'iQOO', cat: 'consumer', label: 'Tech' },
-    { name: 'Digitek', cat: 'consumer', label: 'Tech' },
-    { name: 'Lenovo', cat: 'consumer', label: 'Tech' },
-    { name: 'Max Protein', cat: 'consumer', label: 'Nutrition' },
-    { name: 'Perfetti Van Melle', cat: 'consumer', label: 'FMCG' },
-    { name: 'Physics Wallah (PW)', cat: 'consumer', label: 'EdTech' },
-    { name: 'VLCC', cat: 'consumer', label: 'Wellness' },
-    { name: 'Realme', cat: 'consumer', label: 'Tech' }
+    { name: 'Coca-Cola', cat: 'consumer', label: 'Beverage', logo: 'assets/brands/coca-cola.png', tone: 'light' },
+    { name: 'Campa', cat: 'consumer', label: 'Beverage', logo: 'assets/brands/campa.png', tone: 'light' },
+    { name: 'Red Bull', cat: 'consumer', label: 'Energy', logo: 'assets/brands/red-bull.png', tone: 'light' },
+    { name: 'Monster Energy', cat: 'consumer', label: 'Energy', logo: 'assets/brands/monster-energy.png', tone: 'dark' },
+    { name: 'Pepsi', cat: 'consumer', label: 'Beverage', logo: 'assets/brands/pepsi.png', tone: 'light' },
+    { name: 'Dell', cat: 'consumer', label: 'Tech', logo: 'assets/brands/dell.png', tone: 'light' },
+    { name: 'iQOO', cat: 'consumer', label: 'Tech', logo: 'assets/brands/iqoo.png', tone: 'dark' },
+    { name: 'Digitek', cat: 'consumer', label: 'Tech', logo: 'assets/brands/digitek.png', tone: 'light' },
+    { name: 'Lenovo', cat: 'consumer', label: 'Tech', logo: 'assets/brands/lenovo.png', tone: 'light' },
+    { name: 'Max Protein', cat: 'consumer', label: 'Nutrition', logo: 'assets/brands/max-protein.png', tone: 'light' },
+    { name: 'Perfetti Van Melle', cat: 'consumer', label: 'FMCG', logo: 'assets/brands/perfetti.png', tone: 'light' },
+    { name: 'Physics Wallah (PW)', cat: 'consumer', label: 'EdTech', logo: 'assets/brands/pw.png', tone: 'light' },
+    { name: 'VLCC', cat: 'consumer', label: 'Wellness', logo: 'assets/brands/vlcc.png', tone: 'light' },
+    { name: 'Realme', cat: 'consumer', label: 'Tech', logo: 'assets/brands/realme.png', tone: 'light' }
   ];
 
   // -------------------------------------------------------
@@ -579,18 +579,43 @@
 
     if (row1) {
       const items = [...fb, ...fb];
-      row1.innerHTML = items.map((b) => `<div class="brand-chip-marquee">${b.name}</div>`).join('');
+      row1.innerHTML = items
+        .map(
+          (b) => `
+          <div class="brand-chip-marquee tone-${b.tone}" title="${b.name}">
+            <img src="${b.logo}" alt="${b.name} logo" loading="lazy" />
+          </div>`
+        )
+        .join('');
     }
     if (row2) {
       const items = [...consumer, ...consumer];
-      row2.innerHTML = items.map((b) => `<div class="brand-chip-marquee accent-gold">${b.name}</div>`).join('');
+      row2.innerHTML = items
+        .map(
+          (b) => `
+          <div class="brand-chip-marquee accent-gold tone-${b.tone}" title="${b.name}">
+            <img src="${b.logo}" alt="${b.name} logo" loading="lazy" />
+          </div>`
+        )
+        .join('');
     }
 
     function renderGrid(cat = 'all') {
       if (!grid) return;
       const list = cat === 'all' ? BRANDS : BRANDS.filter((b) => b.cat === cat);
       grid.innerHTML = list
-        .map((b) => `<div class="brand-pill">${b.name}<small>${b.label}</small></div>`)
+        .map(
+          (b) => `
+          <div class="brand-logo-card">
+            <div class="brand-logo-box tone-${b.tone}">
+              <img src="${b.logo}" alt="${b.name} logo" loading="lazy" />
+            </div>
+            <div class="brand-logo-meta">
+              <span class="brand-logo-name">${b.name}</span>
+              <small>${b.label}</small>
+            </div>
+          </div>`
+        )
         .join('');
     }
 

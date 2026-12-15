@@ -1113,50 +1113,114 @@ button {
 }
 
 .brand-chip-marquee {
-  padding: 12px 22px;
-  border-radius: 999px;
-  background: rgba(255, 255, 255, 0.045);
-  border: 1px solid rgba(255, 255, 255, 0.1);
-  font-family: var(--font-display);
-  font-weight: 700;
-  font-size: 0.95rem;
-  white-space: nowrap;
-  color: var(--text-main);
+  height: 68px;
+  min-width: 132px;
+  padding: 10px 16px;
+  border-radius: 16px;
+  background: #040e1a;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  transition: transform 0.25s ease, border-color 0.25s ease;
+}
+
+.brand-chip-marquee.tone-light {
+  background: #ffffff;
+  border-color: rgba(255, 255, 255, 0.25);
 }
 
 .brand-chip-marquee.accent-gold {
-  border-color: rgba(255, 214, 67, 0.35);
-  color: var(--gold);
+  border-color: rgba(255, 214, 67, 0.4);
+}
+
+.brand-chip-marquee img {
+  max-height: 44px;
+  max-width: 120px;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+}
+
+.brand-chip-marquee:hover {
+  transform: translateY(-2px);
+  border-color: var(--lime);
 }
 
 .brand-pill-cloud {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 10px;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(156px, 1fr));
+  gap: 14px;
 }
 
-.brand-pill {
-  padding: 10px 16px;
-  border-radius: 12px;
-  background: rgba(12, 27, 42, 0.72);
+.brand-logo-card {
+  border-radius: 16px;
+  background: rgba(12, 27, 42, 0.78);
   border: 1px solid rgba(255, 255, 255, 0.09);
-  font-size: 0.9rem;
-  font-weight: 500;
-  color: var(--text-main);
-  transition: all 0.22s ease;
+  padding: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  transition: transform 0.25s var(--ease-out), border-color 0.25s ease, box-shadow 0.25s ease;
 }
 
-.brand-pill:hover {
+.brand-logo-card:hover {
+  transform: translateY(-4px);
   border-color: var(--lime);
-  color: var(--lime);
-  transform: translateY(-2px);
+  box-shadow: 0 14px 30px rgba(0, 0, 0, 0.45);
 }
 
-.brand-pill small {
-  color: var(--text-dim);
+.brand-logo-box {
+  height: 82px;
+  padding: 10px 12px;
+  border-radius: 12px;
+  background: #040e1a;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.brand-logo-box.tone-light {
+  background: #ffffff;
+}
+
+.brand-logo-box img {
+  max-width: 100%;
+  max-height: 100%;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+  transition: transform 0.35s var(--ease-out);
+}
+
+.brand-logo-card:hover .brand-logo-box img {
+  transform: scale(1.06);
+}
+
+.brand-logo-meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+  padding: 0 4px 2px;
+}
+
+.brand-logo-name {
+  font-size: 0.84rem;
+  font-weight: 600;
+  color: var(--text-main);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.brand-logo-meta small {
+  color: var(--lime);
   font-family: var(--font-mono);
-  font-size: 0.68rem;
-  margin-left: 6px;
+  font-size: 0.65rem;
+  flex-shrink: 0;
 }
 
 /* =========================================================
