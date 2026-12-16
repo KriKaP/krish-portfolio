@@ -1,4 +1,4 @@
-# Krish Kapoor — Digital Portfolio
+# Krish Kapoor 
 
 Interactive digital portfolio showcasing Krish Kapoor's work in live event operations, brand activations, F&B partnerships, and digital content creation — alongside campus leadership as **College President, University School of Automation and Robotics (USAR), GGSIPU EDC**.
 
