@@ -1,6 +1,6 @@
 # Krish Kapoor 
 
-Interactive digital portfolio showcasing Krish Kapoor's work in live event operations, brand activations, F&B partnerships, and digital content creation — alongside campus leadership as **College President, University School of Automation and Robotics (USAR), GGSIPU EDC**.
+Portfolio showcasing Krish Kapoor's work in live event operations, brand activations, F&B partnerships, and digital content creation — alongside campus leadership as **College President, University School of Automation and Robotics (USAR), GGSIPU EDC**.
 
 ## Highlights
 - **Interactive Stage UI**: Ambient stage spotlights, particle canvas, 3D tilt portrait card, and magnetic hover controls.
